@@ -1,13 +1,8 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
-import Login from './Login.js';
-import Register88 from './Register88';
-import { BrowserRouter, Routes,Route } from 'react-router-dom';
-import { ToastContainer } from 'react-toastify';
-import Cart from './Cart.js';
-import InvestmentCard from './InvestCard.js';
-import InvestmentGrid from './InvestCard.js';
+
+import BreakTheScroll from './MyTools.js';
 
 
 
@@ -16,11 +11,11 @@ const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <>
   
- <ToastContainer
+ {/* <ToastContainer
   autoClose={2000}
   className={200}
-  />
-    <BrowserRouter>
+  /> */}
+    {/* <BrowserRouter>
    
    <Routes>
     <Route path="/" element={<Register88/>}/>
@@ -29,8 +24,9 @@ root.render(
    
    </Routes>
   
-  </BrowserRouter> 
+  </BrowserRouter>  */}
 
+<BreakTheScroll/>
  
 
 
