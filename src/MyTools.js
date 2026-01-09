@@ -8,7 +8,7 @@ import {
   Link,
   useNavigate,
 } from "react-router-dom";
-import ScreenTimeDashboard from "./Screen";
+
 
 /* ----------------- auth helpers ----------------- */
 const isAuthenticated = () => !!localStorage.getItem("authUser");
@@ -166,7 +166,7 @@ function Portal() {
   };
 
   const handleReset = () => {
-   setTimeout(() => navigate("/LinkAcc"), 1200);
+   
   };
 
   const navigate = useNavigate ? null : null; // placeholder if needed
@@ -350,7 +350,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/login" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
-        <Route path="LinkAcc" element={<ScreenTimeDashboard/>} />
+       
 
         <Route
           path="/portal"

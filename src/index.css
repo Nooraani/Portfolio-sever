@@ -1,4 +1,88 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
 
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: #000;
+    color: #fff;
+}
+
+.cart-link {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* Product */
+.product-container {
+    
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.image-section img {
+    position: relative;
+    left: 30vw;
+    perspective: 100vh;
+    width: 30vw;
+    border-radius: 15px;
+    border: 2px solid black;
+    padding-top: 4vh;
+    padding-bottom: 3vh;
+    padding-left: 4vh;
+    padding-right: 4vh;
+    transition: transform 3s ease;
+    transform-style: preserve-3d;
+}
+
+.image-section img:hover {
+    transform: rotateY(180deg) rotateX(30deg) scale(1.05)
+}
+
+.product-info {
+ position: relative;
+ left: 50vh;
+ width: 30vw;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ 
+
+}
+.product-info .About-watch{
+    
+}
+.product-info ul {
+    
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Cart */
+.cart-item {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.cart-item img {
+    width: 80px;
+    
+}
+
+.checkout-btn {
+    background: green;
+    color: white;
+    padding: 12px 20px;
+}
